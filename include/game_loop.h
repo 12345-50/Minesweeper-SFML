@@ -1,0 +1,166 @@
+#pragma once
+
+#include <optional>
+#include <SFML/Graphics.hpp>
+#include "minesweeper.h"
+#include "gamemode.h"
+#include "difficulty.h"
+
+std::optional<bool> runNormalMode(
+    sf::RenderWindow& window,
+    MinesweeperGame& game,
+    GameSettings& currentSettings,
+    std::vector<DifficultyOption>& options,
+    sf::Font& font,
+    sf::RectangleShape& restartButton,
+    sf::Text& restartText,
+    sf::RectangleShape& difficultyButton,
+    sf::Text& difficultyText,
+    sf::Text& minesLeftText,
+    sf::Text& timerText,
+    sf::RectangleShape& popupBg,
+    sf::RectangleShape& closeButton,
+    sf::Text& closeText,
+    sf::RectangleShape& customWidthBox,
+    sf::RectangleShape& customHeightBox,
+    sf::RectangleShape& customMinesBox,
+    sf::RectangleShape& confirmButton,
+    std::string& inputWidthStr,
+    std::string& inputHeightStr,
+    std::string& inputMinesStr,
+    sf::Text& confirmText,
+    sf::Text& endText,
+    sf::Text& inputWidthText,
+    sf::Text& inputHeightText,
+    sf::Text& inputMinesText,
+    sf::RectangleShape& exitButton,
+    sf::Text& exitText
+);
+
+std::optional<bool> runNormalMode2(
+    sf::RenderWindow& window,
+    MinesweeperGame& game,
+    GameSettings& currentSettings,
+    std::vector<DifficultyOption>& options,
+    sf::Font& font,
+    sf::RectangleShape& restartButton,
+    sf::Text& restartText,
+    sf::RectangleShape& difficultyButton,
+    sf::Text& difficultyText,
+    sf::Text& minesLeftText,
+    sf::Text& timerText,
+    sf::RectangleShape& popupBg,
+    sf::RectangleShape& closeButton,
+    sf::Text& closeText,
+    sf::RectangleShape& customWidthBox,
+    sf::RectangleShape& customHeightBox,
+    sf::RectangleShape& customMinesBox,
+    sf::RectangleShape& confirmButton,
+    std::string& inputWidthStr,
+    std::string& inputHeightStr,
+    std::string& inputMinesStr,
+    sf::Text& confirmText,
+    sf::Text& endText,
+    sf::Text& inputWidthText,
+    sf::Text& inputHeightText,
+    sf::Text& inputMinesText,
+    sf::RectangleShape& exitButton,
+    sf::Text& exitText
+);
+
+
+std::optional<bool> runRFRMode(
+    sf::RenderWindow& window,
+    MinesweeperGame& game,
+    GameSettings& currentSettings,
+    std::vector<DifficultyOption>& options,
+    sf::Font& font,
+    sf::RectangleShape& restartButton,
+    sf::Text& restartText,
+    sf::RectangleShape& difficultyButton,
+    sf::Text& difficultyText,
+    sf::Text& minesLeftText,
+    sf::Text& timerText,
+    sf::RectangleShape& popupBg,
+    sf::RectangleShape& closeButton,
+    sf::Text& closeText,
+    sf::RectangleShape& customWidthBox,
+    sf::RectangleShape& customHeightBox,
+    sf::RectangleShape& customMinesBox,
+    sf::RectangleShape& customLowTimeBox,
+    sf::RectangleShape& customHighTimeBox,
+    sf::RectangleShape& confirmButton,
+    std::string& inputWidthStr,
+    std::string& inputHeightStr,
+    std::string& inputMinesStr,
+    std::string& inputLowTimeStr,
+    std::string& inputHighTimeStr,
+    sf::Text& confirmText,
+    sf::Text& endText,
+    sf::Text& inputWidthText,
+    sf::Text& inputHeightText,
+    sf::Text& inputMinesText,
+    sf::Text& inputLowTimeText,
+    sf::Text& inputHighTimeText,
+    sf::RectangleShape& exitButton,
+    sf::Text& exitText
+);
+
+std::optional<bool> runRFRMode2(
+    sf::RenderWindow& window,
+    MinesweeperGame& game,
+    GameSettings& currentSettings,
+    std::vector<DifficultyOption>& options,
+    sf::Font& font,
+    sf::RectangleShape& restartButton,
+    sf::Text& restartText,
+    sf::RectangleShape& difficultyButton,
+    sf::Text& difficultyText,
+    sf::Text& minesLeftText,
+    sf::Text& timerText,
+    sf::RectangleShape& popupBg,
+    sf::RectangleShape& closeButton,
+    sf::Text& closeText,
+    sf::RectangleShape& customWidthBox,
+    sf::RectangleShape& customHeightBox,
+    sf::RectangleShape& customMinesBox,
+    sf::RectangleShape& customLowTimeBox,
+    sf::RectangleShape& customHighTimeBox,
+    sf::RectangleShape& confirmButton,
+    std::string& inputWidthStr,
+    std::string& inputHeightStr,
+    std::string& inputMinesStr,
+    std::string& inputLowTimeStr,
+    std::string& inputHighTimeStr,
+    sf::Text& confirmText,
+    sf::Text& endText,
+    sf::Text& inputWidthText,
+    sf::Text& inputHeightText,
+    sf::Text& inputMinesText,
+    sf::Text& inputLowTimeText,
+    sf::Text& inputHighTimeText,
+    sf::RectangleShape& exitButton,
+    sf::Text& exitText
+);
+
+std::optional<bool> runHardcoreMode(
+    sf::RenderWindow& window,
+    MinesweeperGame& game,
+    GameSettings& currentSettings,
+    sf::Font& font,
+    sf::Text& minesLeftText,
+    sf::Text& endText,
+    sf::RectangleShape& exitButton,
+    sf::Text& exitText
+);
+
+std::optional<bool> runHardcoreMode2(
+    sf::RenderWindow& window,
+    MinesweeperGame& game,
+    GameSettings& currentSettings,
+    sf::Font& font,
+    sf::Text& minesLeftText,
+    sf::Text& endText,
+    sf::RectangleShape& exitButton,
+    sf::Text& exitText
+);

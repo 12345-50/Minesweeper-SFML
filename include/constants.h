@@ -1,0 +1,10 @@
+#ifndef CONSTANTS_H
+#define CONSTANTS_H
+
+const int MINESWEEPER_MIN_WIDTH = 9;
+const int MINESWEEPER_MIN_HEIGHT = 9;
+
+const int MINESWEEPER_MAX_WIDTH = 50;
+const int MINESWEEPER_MAX_HEIGHT = 30;
+
+#endif // CONSTANTS_H
